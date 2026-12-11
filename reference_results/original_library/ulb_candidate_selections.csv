@@ -1,0 +1,5 @@
+cutoff,oof_rows,oof_frauds,selected_candidate,auxiliary_candidate
+3,17733,14,logit_class4.47214_ridge0,historical_anchor
+4,17734,45,historical_anchor,historical_anchor
+5,17733,16,recent_probability,historical_anchor
+6,17734,24,historical_anchor,historical_anchor

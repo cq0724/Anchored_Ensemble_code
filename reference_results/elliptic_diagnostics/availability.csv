@@ -1,0 +1,136 @@
+period,seed,scenario,method,n,q_frauds,u_frauds,fp,fn,selected_anchor
+4,101,All available,historical_probability_anchor,6028,334,337,1125,338,True
+4,101,All available,selector_shared_se,6028,334,337,1125,338,True
+4,101,All available,recent_logistic_unconstrained,6028,334,337,2364,25,True
+4,101,Stochastic,historical_probability_anchor,6028,218,218,276,384,False
+4,101,Stochastic,selector_shared_se,6028,218,218,220,385,False
+4,101,Stochastic,recent_logistic_unconstrained,6028,218,218,2413,65,False
+4,101,Class-dependent,historical_probability_anchor,6028,124,134,191,404,False
+4,101,Class-dependent,selector_shared_se,6028,124,134,236,383,False
+4,101,Class-dependent,recent_logistic_unconstrained,6028,124,134,228,432,False
+4,202,All available,historical_probability_anchor,6028,334,337,1125,338,True
+4,202,All available,selector_shared_se,6028,334,337,1125,338,True
+4,202,All available,recent_logistic_unconstrained,6028,334,337,2364,25,True
+4,202,Stochastic,historical_probability_anchor,6028,211,218,1125,338,False
+4,202,Stochastic,selector_shared_se,6028,211,218,808,350,False
+4,202,Stochastic,recent_logistic_unconstrained,6028,211,218,2139,65,False
+4,202,Class-dependent,historical_probability_anchor,6028,114,129,456,364,True
+4,202,Class-dependent,selector_shared_se,6028,114,129,456,364,True
+4,202,Class-dependent,recent_logistic_unconstrained,6028,114,129,357,398,True
+4,303,All available,historical_probability_anchor,6028,334,337,1125,338,True
+4,303,All available,selector_shared_se,6028,334,337,1125,338,True
+4,303,All available,recent_logistic_unconstrained,6028,334,337,2364,25,True
+4,303,Stochastic,historical_probability_anchor,6028,236,210,1110,338,True
+4,303,Stochastic,selector_shared_se,6028,236,210,1110,338,True
+4,303,Stochastic,recent_logistic_unconstrained,6028,236,210,2431,52,True
+4,303,Class-dependent,historical_probability_anchor,6028,124,111,191,404,False
+4,303,Class-dependent,selector_shared_se,6028,124,111,199,393,False
+4,303,Class-dependent,recent_logistic_unconstrained,6028,124,111,218,433,False
+4,404,All available,historical_probability_anchor,6028,334,337,1125,338,True
+4,404,All available,selector_shared_se,6028,334,337,1125,338,True
+4,404,All available,recent_logistic_unconstrained,6028,334,337,2364,25,True
+4,404,Stochastic,historical_probability_anchor,6028,204,212,218,396,True
+4,404,Stochastic,selector_shared_se,6028,204,212,218,396,True
+4,404,Stochastic,recent_logistic_unconstrained,6028,204,212,2199,35,True
+4,404,Class-dependent,historical_probability_anchor,6028,110,114,113,422,True
+4,404,Class-dependent,selector_shared_se,6028,110,114,113,422,True
+4,404,Class-dependent,recent_logistic_unconstrained,6028,110,114,195,438,True
+4,505,All available,historical_probability_anchor,6028,334,337,1125,338,True
+4,505,All available,selector_shared_se,6028,334,337,1125,338,True
+4,505,All available,recent_logistic_unconstrained,6028,334,337,2364,25,True
+4,505,Stochastic,historical_probability_anchor,6028,220,215,1125,338,True
+4,505,Stochastic,selector_shared_se,6028,220,215,1125,338,True
+4,505,Stochastic,recent_logistic_unconstrained,6028,220,215,2242,57,True
+4,505,Class-dependent,historical_probability_anchor,6028,125,101,206,399,True
+4,505,Class-dependent,selector_shared_se,6028,125,101,206,399,True
+4,505,Class-dependent,recent_logistic_unconstrained,6028,125,101,382,399,True
+5,101,All available,historical_probability_anchor,8642,552,550,5044,2,False
+5,101,All available,selector_shared_se,8642,552,550,5040,2,False
+5,101,All available,recent_logistic_unconstrained,8642,552,550,826,128,False
+5,101,Stochastic,historical_probability_anchor,8642,377,366,5044,2,False
+5,101,Stochastic,selector_shared_se,8642,377,366,5040,2,False
+5,101,Stochastic,recent_logistic_unconstrained,8642,377,366,636,145,False
+5,101,Class-dependent,historical_probability_anchor,8642,182,187,4548,3,True
+5,101,Class-dependent,selector_shared_se,8642,182,187,4548,3,True
+5,101,Class-dependent,recent_logistic_unconstrained,8642,182,187,503,158,True
+5,202,All available,historical_probability_anchor,8642,552,550,5044,2,False
+5,202,All available,selector_shared_se,8642,552,550,5040,2,False
+5,202,All available,recent_logistic_unconstrained,8642,552,550,826,128,False
+5,202,Stochastic,historical_probability_anchor,8642,393,357,5044,2,False
+5,202,Stochastic,selector_shared_se,8642,393,357,5040,2,False
+5,202,Stochastic,recent_logistic_unconstrained,8642,393,357,901,122,False
+5,202,Class-dependent,historical_probability_anchor,8642,216,175,4575,3,False
+5,202,Class-dependent,selector_shared_se,8642,216,175,4569,3,False
+5,202,Class-dependent,recent_logistic_unconstrained,8642,216,175,360,168,False
+5,303,All available,historical_probability_anchor,8642,552,550,5044,2,False
+5,303,All available,selector_shared_se,8642,552,550,5040,2,False
+5,303,All available,recent_logistic_unconstrained,8642,552,550,826,128,False
+5,303,Stochastic,historical_probability_anchor,8642,362,360,4729,3,False
+5,303,Stochastic,selector_shared_se,8642,362,360,4726,3,False
+5,303,Stochastic,recent_logistic_unconstrained,8642,362,360,1743,76,False
+5,303,Class-dependent,historical_probability_anchor,8642,197,195,4575,3,False
+5,303,Class-dependent,selector_shared_se,8642,197,195,4569,3,False
+5,303,Class-dependent,recent_logistic_unconstrained,8642,197,195,293,169,False
+5,404,All available,historical_probability_anchor,8642,552,550,5044,2,False
+5,404,All available,selector_shared_se,8642,552,550,5040,2,False
+5,404,All available,recent_logistic_unconstrained,8642,552,550,826,128,False
+5,404,Stochastic,historical_probability_anchor,8642,350,368,4877,3,False
+5,404,Stochastic,selector_shared_se,8642,350,368,4875,3,False
+5,404,Stochastic,recent_logistic_unconstrained,8642,350,368,1166,101,False
+5,404,Class-dependent,historical_probability_anchor,8642,196,178,4555,3,True
+5,404,Class-dependent,selector_shared_se,8642,196,178,4555,3,True
+5,404,Class-dependent,recent_logistic_unconstrained,8642,196,178,708,128,True
+5,505,All available,historical_probability_anchor,8642,552,550,5044,2,False
+5,505,All available,selector_shared_se,8642,552,550,5040,2,False
+5,505,All available,recent_logistic_unconstrained,8642,552,550,826,128,False
+5,505,Stochastic,historical_probability_anchor,8642,345,359,5033,2,False
+5,505,Stochastic,selector_shared_se,8642,345,359,5030,2,False
+5,505,Stochastic,recent_logistic_unconstrained,8642,345,359,798,121,False
+5,505,Class-dependent,historical_probability_anchor,8642,198,204,4555,3,False
+5,505,Class-dependent,selector_shared_se,8642,198,204,4552,3,False
+5,505,Class-dependent,recent_logistic_unconstrained,8642,198,204,719,136,False
+6,101,All available,historical_probability_anchor,6687,358,374,195,161,False
+6,101,All available,selector_shared_se,6687,358,374,289,159,False
+6,101,All available,recent_logistic_unconstrained,6687,358,374,502,154,False
+6,101,Stochastic,historical_probability_anchor,6687,250,247,195,161,False
+6,101,Stochastic,selector_shared_se,6687,250,247,307,159,False
+6,101,Stochastic,recent_logistic_unconstrained,6687,250,247,1743,106,False
+6,101,Class-dependent,historical_probability_anchor,6687,133,141,185,161,False
+6,101,Class-dependent,selector_shared_se,6687,133,141,239,161,False
+6,101,Class-dependent,recent_logistic_unconstrained,6687,133,141,65,166,False
+6,202,All available,historical_probability_anchor,6687,358,374,195,161,False
+6,202,All available,selector_shared_se,6687,358,374,1979,110,False
+6,202,All available,recent_logistic_unconstrained,6687,358,374,502,154,False
+6,202,Stochastic,historical_probability_anchor,6687,235,236,195,161,True
+6,202,Stochastic,selector_shared_se,6687,235,236,195,161,True
+6,202,Stochastic,recent_logistic_unconstrained,6687,235,236,558,154,True
+6,202,Class-dependent,historical_probability_anchor,6687,128,125,195,161,True
+6,202,Class-dependent,selector_shared_se,6687,128,125,195,161,True
+6,202,Class-dependent,recent_logistic_unconstrained,6687,128,125,151,164,True
+6,303,All available,historical_probability_anchor,6687,358,374,195,161,True
+6,303,All available,selector_shared_se,6687,358,374,195,161,True
+6,303,All available,recent_logistic_unconstrained,6687,358,374,502,154,True
+6,303,Stochastic,historical_probability_anchor,6687,229,219,185,161,True
+6,303,Stochastic,selector_shared_se,6687,229,219,185,161,True
+6,303,Stochastic,recent_logistic_unconstrained,6687,229,219,1165,130,True
+6,303,Class-dependent,historical_probability_anchor,6687,126,124,63,166,False
+6,303,Class-dependent,selector_shared_se,6687,126,124,66,166,False
+6,303,Class-dependent,recent_logistic_unconstrained,6687,126,124,84,165,False
+6,404,All available,historical_probability_anchor,6687,358,374,195,161,False
+6,404,All available,selector_shared_se,6687,358,374,1685,117,False
+6,404,All available,recent_logistic_unconstrained,6687,358,374,502,154,False
+6,404,Stochastic,historical_probability_anchor,6687,221,236,195,161,True
+6,404,Stochastic,selector_shared_se,6687,221,236,195,161,True
+6,404,Stochastic,recent_logistic_unconstrained,6687,221,236,985,138,True
+6,404,Class-dependent,historical_probability_anchor,6687,127,111,178,161,False
+6,404,Class-dependent,selector_shared_se,6687,127,111,180,163,False
+6,404,Class-dependent,recent_logistic_unconstrained,6687,127,111,166,164,False
+6,505,All available,historical_probability_anchor,6687,358,374,195,161,True
+6,505,All available,selector_shared_se,6687,358,374,195,161,True
+6,505,All available,recent_logistic_unconstrained,6687,358,374,502,154,True
+6,505,Stochastic,historical_probability_anchor,6687,230,252,195,161,True
+6,505,Stochastic,selector_shared_se,6687,230,252,195,161,True
+6,505,Stochastic,recent_logistic_unconstrained,6687,230,252,453,156,True
+6,505,Class-dependent,historical_probability_anchor,6687,126,136,126,165,False
+6,505,Class-dependent,selector_shared_se,6687,126,136,158,164,False
+6,505,Class-dependent,recent_logistic_unconstrained,6687,126,136,68,165,False

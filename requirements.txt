@@ -1,0 +1,16 @@
+# Tested with Python 3.12.7 on Windows. For CUDA instructions, see README.md.
+numpy==1.26.4
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.8.0
+lightgbm==4.5.0
+xgboost==2.1.3
+catboost==1.2.10
+pyarrow==24.0.0
+matplotlib==3.10.9
+joblib==1.4.2
+threadpoolctl==3.5.0
+kagglehub==0.3.6
+torch==2.6.0
+tabm==0.0.3
+rtdl-num-embeddings==0.0.12

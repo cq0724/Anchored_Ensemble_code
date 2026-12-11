@@ -1,0 +1,26 @@
+{
+  "BAF_NeurIPS_2022": {
+    "url": "https://github.com/feedzai/bank-account-fraud",
+    "commit": "3377cfd8fc20edcda3dd9dd14c10ed3dd276c6de",
+    "search_space": "notebooks/lightgbm_hyperparameter_space.yaml",
+    "adaptation": "Author search ranges with historical HPO validation, early stopping and fixed-size training cohorts; not the paper's exact split or published scores."
+  },
+  "BAF_KDD_2023": {
+    "url": "https://github.com/feedzai/data-bias-fraud-study",
+    "commit": "577b942850bf8cfabc60891a47e95a28221e5c6d",
+    "use": "Reference and provenance; no claim to run its original fairness experiment unchanged."
+  },
+  "TabM_ICLR_2025": {
+    "url": "https://github.com/yandex-research/tabm",
+    "paper": "https://arxiv.org/abs/2410.24210",
+    "commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+    "package": "tabm==0.0.3",
+    "adaptation": "Official TabM and official piecewise-linear embeddings; binary-loss/temporal-data training adapter, not exact reproduction of published benchmark results."
+  },
+  "native_libraries": {
+    "LightGBM": "https://github.com/microsoft/LightGBM",
+    "XGBoost": "https://github.com/dmlc/xgboost",
+    "CatBoost": "https://github.com/catboost/catboost"
+  },
+  "proposed_method": "Historical cross-fitted risk selection of convex mixtures over the same tuned expert pool. Candidate adaptation, novelty not established, no SOTA claim."
+}

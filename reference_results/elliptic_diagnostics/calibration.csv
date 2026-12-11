@@ -1,0 +1,82 @@
+period,rule,score,decision,fp,fn,n,alerts
+4,historical_probability_anchor,Raw,Fixed 1/21,473,364,6028,1211
+4,historical_probability_anchor,Raw,Source threshold,1125,338,6028,1889
+4,historical_probability_anchor,Raw,Top 5%,0,801,6028,301
+4,historical_probability_anchor,Platt,Fixed 1/21,1588,334,6028,2356
+4,historical_probability_anchor,Platt,Source threshold,1125,338,6028,1889
+4,historical_probability_anchor,Platt,Top 5%,0,801,6028,301
+4,historical_probability_anchor,Platt with target log-odds shift +0.6,Fixed 1/21,2286,329,6028,3059
+4,historical_probability_anchor,Platt with target log-odds shift +0.6,Source threshold,1661,333,6028,2430
+4,historical_probability_anchor,Platt with target log-odds shift +0.6,Top 5%,0,801,6028,301
+4,selector_shared_se,Raw,Fixed 1/21,473,364,6028,1211
+4,selector_shared_se,Raw,Source threshold,1125,338,6028,1889
+4,selector_shared_se,Raw,Top 5%,0,801,6028,301
+4,selector_shared_se,Platt,Fixed 1/21,1588,334,6028,2356
+4,selector_shared_se,Platt,Source threshold,1125,338,6028,1889
+4,selector_shared_se,Platt,Top 5%,0,801,6028,301
+4,selector_shared_se,Platt with target log-odds shift +0.6,Fixed 1/21,2286,329,6028,3059
+4,selector_shared_se,Platt with target log-odds shift +0.6,Source threshold,1661,333,6028,2430
+4,selector_shared_se,Platt with target log-odds shift +0.6,Top 5%,0,801,6028,301
+4,recent_logistic_unconstrained,Raw,Fixed 1/21,1311,277,6028,2136
+4,recent_logistic_unconstrained,Raw,Source threshold,2364,25,6028,3441
+4,recent_logistic_unconstrained,Raw,Top 5%,2,803,6028,301
+4,recent_logistic_unconstrained,Platt,Fixed 1/21,1270,280,6028,2092
+4,recent_logistic_unconstrained,Platt,Source threshold,2364,25,6028,3441
+4,recent_logistic_unconstrained,Platt,Top 5%,2,803,6028,301
+4,recent_logistic_unconstrained,Platt with target log-odds shift +0.6,Fixed 1/21,1963,82,6028,2983
+4,recent_logistic_unconstrained,Platt with target log-odds shift +0.6,Source threshold,3515,0,6028,4617
+4,recent_logistic_unconstrained,Platt with target log-odds shift +0.6,Top 5%,2,803,6028,301
+5,historical_probability_anchor,Raw,Fixed 1/21,1142,72,8642,1802
+5,historical_probability_anchor,Raw,Source threshold,5044,2,8642,5774
+5,historical_probability_anchor,Raw,Top 5%,1,301,8642,432
+5,historical_probability_anchor,Platt,Fixed 1/21,5238,0,8642,5970
+5,historical_probability_anchor,Platt,Source threshold,5044,2,8642,5774
+5,historical_probability_anchor,Platt,Top 5%,1,301,8642,432
+5,historical_probability_anchor,Platt with target log-odds shift +0.6,Fixed 1/21,6166,0,8642,6898
+5,historical_probability_anchor,Platt with target log-odds shift +0.6,Source threshold,5962,0,8642,6694
+5,historical_probability_anchor,Platt with target log-odds shift +0.6,Top 5%,1,301,8642,432
+5,selector_shared_se,Raw,Fixed 1/21,3054,20,8642,3766
+5,selector_shared_se,Raw,Source threshold,5040,2,8642,5770
+5,selector_shared_se,Raw,Top 5%,1,301,8642,432
+5,selector_shared_se,Platt,Fixed 1/21,5246,0,8642,5978
+5,selector_shared_se,Platt,Source threshold,5040,2,8642,5770
+5,selector_shared_se,Platt,Top 5%,1,301,8642,432
+5,selector_shared_se,Platt with target log-odds shift +0.6,Fixed 1/21,6181,0,8642,6913
+5,selector_shared_se,Platt with target log-odds shift +0.6,Source threshold,5965,0,8642,6697
+5,selector_shared_se,Platt with target log-odds shift +0.6,Top 5%,1,301,8642,432
+5,recent_logistic_unconstrained,Raw,Fixed 1/21,1580,86,8642,2226
+5,recent_logistic_unconstrained,Raw,Source threshold,826,128,8642,1430
+5,recent_logistic_unconstrained,Raw,Top 5%,4,304,8642,432
+5,recent_logistic_unconstrained,Platt,Fixed 1/21,1285,94,8642,1923
+5,recent_logistic_unconstrained,Platt,Source threshold,826,128,8642,1430
+5,recent_logistic_unconstrained,Platt,Top 5%,4,304,8642,432
+5,recent_logistic_unconstrained,Platt with target log-odds shift +0.6,Fixed 1/21,2340,76,8642,2996
+5,recent_logistic_unconstrained,Platt with target log-odds shift +0.6,Source threshold,1190,98,8642,1824
+5,recent_logistic_unconstrained,Platt with target log-odds shift +0.6,Top 5%,4,304,8642,432
+6,historical_probability_anchor,Raw,Fixed 1/21,787,144,6687,812
+6,historical_probability_anchor,Raw,Source threshold,195,161,6687,203
+6,historical_probability_anchor,Raw,Top 5%,324,159,6687,334
+6,historical_probability_anchor,Platt,Fixed 1/21,894,141,6687,922
+6,historical_probability_anchor,Platt,Source threshold,195,161,6687,203
+6,historical_probability_anchor,Platt,Top 5%,324,159,6687,334
+6,historical_probability_anchor,Platt with target log-odds shift +0.6,Fixed 1/21,1387,125,6687,1431
+6,historical_probability_anchor,Platt with target log-odds shift +0.6,Source threshold,413,157,6687,425
+6,historical_probability_anchor,Platt with target log-odds shift +0.6,Top 5%,324,159,6687,334
+6,selector_shared_se,Raw,Fixed 1/21,1306,129,6687,1346
+6,selector_shared_se,Raw,Source threshold,289,159,6687,299
+6,selector_shared_se,Raw,Top 5%,324,159,6687,334
+6,selector_shared_se,Platt,Fixed 1/21,879,139,6687,909
+6,selector_shared_se,Platt,Source threshold,289,159,6687,299
+6,selector_shared_se,Platt,Top 5%,324,159,6687,334
+6,selector_shared_se,Platt with target log-odds shift +0.6,Fixed 1/21,1450,126,6687,1493
+6,selector_shared_se,Platt with target log-odds shift +0.6,Source threshold,525,156,6687,538
+6,selector_shared_se,Platt with target log-odds shift +0.6,Top 5%,324,159,6687,334
+6,recent_logistic_unconstrained,Raw,Fixed 1/21,1091,132,6687,1128
+6,recent_logistic_unconstrained,Raw,Source threshold,502,154,6687,517
+6,recent_logistic_unconstrained,Raw,Top 5%,324,159,6687,334
+6,recent_logistic_unconstrained,Platt,Fixed 1/21,1065,133,6687,1101
+6,recent_logistic_unconstrained,Platt,Source threshold,502,154,6687,517
+6,recent_logistic_unconstrained,Platt,Top 5%,324,159,6687,334
+6,recent_logistic_unconstrained,Platt with target log-odds shift +0.6,Fixed 1/21,1629,113,6687,1685
+6,recent_logistic_unconstrained,Platt with target log-odds shift +0.6,Source threshold,874,141,6687,902
+6,recent_logistic_unconstrained,Platt with target log-odds shift +0.6,Top 5%,324,159,6687,334

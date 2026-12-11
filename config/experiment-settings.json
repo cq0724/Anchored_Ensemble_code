@@ -1,0 +1,1342 @@
+{
+  "description": "Recorded run settings. Workstation paths are replaced with repository-relative paths. Recorded source hashes refer to the historical runs.",
+  "data": {
+    "baf": {
+      "version": 2,
+      "Base.csv": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809"
+    },
+    "ulb": {
+      "version": 3,
+      "creditcard.csv": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89"
+    },
+    "elliptic": {
+      "version": 1,
+      "elliptic_txs_features.csv": "fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0",
+      "elliptic_txs_classes.csv": "93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493",
+      "prepared_sha256": "7c9191c5640adeefed61066b7ac062f39604cdf1b8d7a37615f083435ca21ea1"
+    },
+    "handbook": {
+      "public_blob": "3af320f0098f23c11e7fb7ff8262d9cca59daffe",
+      "n_customers": 300,
+      "n_terminals": 800,
+      "days": 49,
+      "customer_seed": 1102,
+      "terminal_seed": 1103,
+      "radius": 5,
+      "features": [
+        "log_amount",
+        "sin_hour",
+        "cos_hour"
+      ],
+      "test_periods": [
+        4,
+        5,
+        6
+      ],
+      "group_days": 7,
+      "delays": [
+        0,
+        1
+      ],
+      "rho": 20,
+      "base_seed": 42,
+      "folds": [
+        42,
+        7,
+        123,
+        2025,
+        2026
+      ],
+      "models": [
+        "lightgbm",
+        "xgboost",
+        "catboost"
+      ],
+      "trials": 3,
+      "max_trees": 600,
+      "tree_patience": 60,
+      "generated_sha256": "955b3f87515317cff0dcb5a05feb2477e80c5f9cedc731fbe31e327f74cad99a"
+    }
+  },
+  "reported_matched_coverage": {
+    "baf": {
+      "costs": [
+        10,
+        20,
+        50
+      ],
+      "delay_0_months": [
+        5,
+        6,
+        7
+      ],
+      "delay_1_months": [
+        6,
+        7
+      ]
+    },
+    "ulb": {
+      "costs": [
+        10,
+        20,
+        50
+      ],
+      "delay_0_periods": [
+        5,
+        6,
+        7
+      ],
+      "delay_1_periods": [
+        5,
+        6,
+        7
+      ]
+    },
+    "standard_error_multipliers": [
+      0,
+      0.5,
+      1,
+      2
+    ],
+    "primary_standard_error_multiplier": 1
+  },
+  "plans": {
+    "baf_primary": {
+      "datasets": [
+        "Base"
+      ],
+      "models": [
+        "baf_lgbm",
+        "lightgbm",
+        "xgboost",
+        "catboost",
+        "tabm"
+      ],
+      "regimes": [
+        "pooled",
+        "recent",
+        "full"
+      ],
+      "data_dir": "data",
+      "output_dir": "results/strong_benchmark",
+      "download": true,
+      "demo": false,
+      "train_budget": 50000,
+      "trials": 100,
+      "tabm_trials": 8,
+      "max_trees": 5000,
+      "max_epochs": 120,
+      "patience": 15,
+      "tree_patience": 100,
+      "jobs": 4,
+      "device": "cuda",
+      "seeds": [
+        42
+      ],
+      "delays": [
+        0,
+        1
+      ],
+      "test_months": [
+        5,
+        6,
+        7
+      ],
+      "costs": [
+        10,
+        20,
+        50,
+        100
+      ],
+      "fprs": [
+        0.01,
+        0.05,
+        0.1
+      ],
+      "sample_per_month": 0,
+      "save_scores": true,
+      "protocol": "strong-baseline-v1",
+      "python": "3.9.25",
+      "packages": {
+        "numpy": "2.0.2",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.13.1",
+        "lightgbm": "4.5.0",
+        "xgboost": "2.1.3",
+        "catboost": "1.2.10",
+        "tabm": "0.0.3",
+        "torch": "2.8.0+cu128",
+        "rtdl-num-embeddings": "0.0.12"
+      },
+      "sources": {
+        "strong_experiment/bank.py": "04d71333de3b457e3712a25d72d60abd86acf5d7b10b965ca5855a3d916eb321",
+        "strong_experiment/check_environment.py": "2a7444e6728049c2e92ded117f299f5eb1db5378055644ba049870648d8bcf9b",
+        "strong_experiment/decision.py": "561e052680b1ea25d48b7e77f5ba614e924583731bb206d885c62afd3f546f34",
+        "strong_experiment/models.py": "a2b677ff5b4c080c383844e15a716325bde8dbf63e1d3ef5ad51382d599652ee",
+        "strong_experiment/run_benchmark.py": "6b451c393e3badd6b1833581cf3c721c975195829d70457d2de5c3a23e813dc1",
+        "strong_experiment/sources.json": "6923d67afeaf1aac048b688dbfa3344b5b1e78afc77611caa0636bd5e1b7cbe3",
+        "experiment/run.py": "8f48bf2a9d7938bfc81c1870c6e504d5038d2e243e90dda305621db6c95888ae",
+        "experiment/data_access.py": "33845dc2b1a1dd165edcab78adf849da7cf1962083ab435ac255e11f489aa6e1"
+      },
+      "inputs": [
+        {
+          "name": "Base",
+          "sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "path": "data/Base.csv"
+        }
+      ],
+      "initial_cutoff": 2,
+      "primary_scenario": "cost_20",
+      "near_best_margin": 0.02,
+      "status": "development on previously inspected synthetic BAF; not a SOTA claim"
+    },
+    "ulb_primary": {
+      "options": {
+        "data_file": "data/external/ULB2013/creditcard.csv",
+        "dataset_name": "ULB2013_official_v3",
+        "label_col": "Class",
+        "time_col": "Time",
+        "time_kind": "numeric",
+        "drop_cols": [],
+        "drop_exact_duplicates": true,
+        "periods": 8,
+        "test_periods": [
+          5,
+          6,
+          7
+        ],
+        "delays": [
+          0,
+          1
+        ],
+        "models": [
+          "lightgbm",
+          "xgboost",
+          "catboost",
+          "tabm"
+        ],
+        "trials": 20,
+        "tabm_trials": 4,
+        "max_trees": 2000,
+        "max_epochs": 80,
+        "tree_patience": 100,
+        "patience": 10,
+        "jobs": 4,
+        "device": "auto",
+        "seed": 42,
+        "costs": [
+          20.0
+        ],
+        "prepare_only": false,
+        "output_dir": "results/external_temporal"
+      },
+      "preparation": {
+        "label_column": "Class",
+        "time_column": "Time",
+        "time_kind": "numeric",
+        "time_periods": 8,
+        "period_edges": [
+          0.0,
+          38192.0,
+          54204.75,
+          70140.875,
+          84692.5,
+          123430.0,
+          139298.0,
+          154281.0,
+          172792.0
+        ],
+        "removed_columns": [
+          "Class",
+          "Time"
+        ],
+        "feature_names": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25",
+          "V26",
+          "V27",
+          "V28",
+          "Amount"
+        ],
+        "n": 283726,
+        "original_rows": 284807,
+        "exact_duplicates_removed": 1081,
+        "drop_exact_duplicates": true,
+        "partition": "offline chronological timestamp quantiles; equal timestamps stay together; not calendar months",
+        "delay_unit": "time-quantile period, not necessarily a month",
+        "demographics": "no fabricated age or fairness subgroup field"
+      },
+      "input_sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+      "packages": {
+        "numpy": "2.0.2",
+        "pandas": "2.3.3",
+        "scipy": "1.13.1",
+        "scikit-learn": "1.6.1",
+        "lightgbm": "4.5.0",
+        "xgboost": "2.1.3",
+        "catboost": "1.2.10",
+        "tabm": "0.0.3",
+        "torch": "2.8.0+cu128",
+        "rtdl-num-embeddings": "0.0.12"
+      },
+      "python": "3.9.25",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "sources": {
+        "experiment/external_temporal.py": "3a47b0768b4fa7145ef1228552d2b7beb60f4f8e1d780b0db5af093b7ea9aade",
+        "experiment/anchored_ensemble.py": "369f14ff8268c43a092590190ce8aeeaf1091f2f6585d22c188f2f4441b380a4",
+        "experiment/paper_evidence.py": "c118540434abbbcb8fcec70985cd93af7c4c1768117690479c629fc1f5606147",
+        "strong_experiment/bank.py": "04d71333de3b457e3712a25d72d60abd86acf5d7b10b965ca5855a3d916eb321",
+        "strong_experiment/models.py": "a2b677ff5b4c080c383844e15a716325bde8dbf63e1d3ef5ad51382d599652ee",
+        "strong_experiment/run_benchmark.py": "0b22eb48327278b20d3b0e64e48bf1dc806de247735e5af0bb946d90c5873ee3",
+        "strong_experiment/decision.py": "561e052680b1ea25d48b7e77f5ba614e924583731bb206d885c62afd3f546f34",
+        "experiment/run.py": "8f48bf2a9d7938bfc81c1870c6e504d5038d2e243e90dda305621db6c95888ae",
+        "experiment/run_ulb_external.py": "7f57c94a6e5c7492ee34ac88edc1550168a765fc3b1ee2453f68cf8d48a2b179",
+        "research_v2/protocol_external_ulb.md": "39519a74d6f4b320117f3e9ba26535a018eff24f2857731dddc9f106182b340f"
+      },
+      "model_library": "one unrestricted-history expert per declared model family; not the BAF15-expert library",
+      "base_seed": 42,
+      "source_independence_verified": false,
+      "scope": "new data source must be verified by researcher; timestamps are held out chronologically; not automatic SOTA"
+    },
+    "common_pool": {
+      "costs": [
+        20.0
+      ],
+      "datasets": [
+        "BAF",
+        "ULB"
+      ],
+      "base_seed": 42,
+      "selection_seeds": [
+        42,
+        7,
+        123,
+        2025,
+        2026
+      ],
+      "jobs": 4,
+      "windows": [
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          0,
+          6,
+          5
+        ],
+        [
+          0,
+          7,
+          6
+        ],
+        [
+          1,
+          5,
+          3
+        ],
+        [
+          1,
+          6,
+          4
+        ],
+        [
+          1,
+          7,
+          5
+        ]
+      ],
+      "allow_partial": false,
+      "preflight_only": false,
+      "sources": {
+        "experiment/run_review_revision.py": "b9d5f3a4be5d5106ecf52154a24c098ba996a20947310a9196a82e614c49314b",
+        "experiment/review_update.py": "2854bb46e660d42260a03009ad17b6b911ca250c9dc61b46852af7e286d35198",
+        "experiment/anchored_ensemble.py": "369f14ff8268c43a092590190ce8aeeaf1091f2f6585d22c188f2f4441b380a4",
+        "experiment/external_temporal.py": "3a47b0768b4fa7145ef1228552d2b7beb60f4f8e1d780b0db5af093b7ea9aade",
+        "experiment/run_cached_improvement.py": "9d5385acdb3362dd3851e2084a036b036abbb0889d60646641a098996a6a6cd8",
+        "experiment/evaluate_saved_scores.py": "c9636060d0409a725b17ec1e434c25258ccebcae4c4f9731a32dba48e1d36c3a",
+        "experiment/cached_data.py": "1220f4f78d5cfceedd461f3c9b51b70b9d445022f271887fa187efe76888c4a5",
+        "experiment/data_access.py": "33845dc2b1a1dd165edcab78adf849da7cf1962083ab435ac255e11f489aa6e1",
+        "experiment/run.py": "8f48bf2a9d7938bfc81c1870c6e504d5038d2e243e90dda305621db6c95888ae",
+        "strong_experiment/run_benchmark.py": "0b22eb48327278b20d3b0e64e48bf1dc806de247735e5af0bb946d90c5873ee3",
+        "strong_experiment/decision.py": "561e052680b1ea25d48b7e77f5ba614e924583731bb206d885c62afd3f546f34",
+        "strong_experiment/bank.py": "04d71333de3b457e3712a25d72d60abd86acf5d7b10b965ca5855a3d916eb321",
+        "research_v2/protocol_review_revision.md": "7ab28d1a7e777851ce2b231ee7d5d74b64370cca23e83a3e480aba750c744852"
+      },
+      "python": "3.9.25",
+      "packages": {
+        "numpy": "2.0.2",
+        "pandas": "2.3.3",
+        "scipy": "1.13.1",
+        "scikit-learn": "1.6.1"
+      },
+      "input_overrides": {
+        "baf_run_dir": null,
+        "ulb_run_dir": null,
+        "baf_data_file": null,
+        "ulb_data_file": null
+      },
+      "status": "review-driven exploratory diagnostics; inspected data; no independent confirmation",
+      "base_model_training_enabled": false,
+      "new_method_selected_by_test": false
+    },
+    "ulb_matched": {
+      "options": {
+        "datasets": [
+          "ULB"
+        ],
+        "base_seed": 42,
+        "selection_seeds": [
+          42,
+          7,
+          123,
+          2025,
+          2026
+        ],
+        "costs": [
+          10.0,
+          20.0,
+          50.0
+        ],
+        "delays": [
+          0,
+          1
+        ],
+        "test_periods": [
+          5,
+          6,
+          7
+        ],
+        "jobs": 4,
+        "preflight_only": false,
+        "baf_data_file": null,
+        "ulb_data_file": null,
+        "baf_run_dir": null,
+        "ulb_run_dir": null,
+        "output_dir": "results/review_matched_allocation"
+      },
+      "windows": [
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          0,
+          6,
+          5
+        ],
+        [
+          0,
+          7,
+          6
+        ],
+        [
+          1,
+          5,
+          3
+        ],
+        [
+          1,
+          6,
+          4
+        ],
+        [
+          1,
+          7,
+          5
+        ]
+      ],
+      "sources": {
+        "experiment/run_matched_allocation.py": "2dc27c29e8de0dd9b1b3ad7ade0e81d817e287f63c041e8dd3e4b08a50be6f6c",
+        "experiment/review_matched_allocation.py": "3089b327b0de1af2bee2c63b51d92710981c706ff514649f775c04f90cea1c40",
+        "experiment/review_update.py": "2854bb46e660d42260a03009ad17b6b911ca250c9dc61b46852af7e286d35198",
+        "experiment/anchored_ensemble.py": "369f14ff8268c43a092590190ce8aeeaf1091f2f6585d22c188f2f4441b380a4",
+        "experiment/run_review_revision.py": "b9d5f3a4be5d5106ecf52154a24c098ba996a20947310a9196a82e614c49314b",
+        "research_v2/protocol_review_round3.md": "9cad52ad938e4913bf0011326f4c41500bcdaf13351109f3b2ebf4f649c7afb6"
+      },
+      "packages": {
+        "numpy": "1.26.4",
+        "pandas": "3.0.3",
+        "scipy": "1.17.1",
+        "scikit-learn": "1.8.0"
+      },
+      "scope": "exploratory fixed-bank matched-count diagnostic on inspected data"
+    },
+    "baf_matched_delayed": {
+      "options": {
+        "datasets": [
+          "BAF"
+        ],
+        "base_seed": 42,
+        "selection_seeds": [
+          42,
+          7,
+          123,
+          2025,
+          2026
+        ],
+        "costs": [
+          10.0,
+          20.0,
+          50.0
+        ],
+        "delays": [
+          1
+        ],
+        "test_periods": [
+          6,
+          7
+        ],
+        "jobs": 3,
+        "preflight_only": false,
+        "baf_data_file": null,
+        "ulb_data_file": null,
+        "baf_run_dir": null,
+        "ulb_run_dir": null,
+        "output_dir": "results/entropy_r1/matched_delayed"
+      },
+      "windows": [
+        [
+          1,
+          6,
+          4
+        ],
+        [
+          1,
+          7,
+          5
+        ]
+      ],
+      "sources": {
+        "experiment/run_matched_allocation.py": "2dc27c29e8de0dd9b1b3ad7ade0e81d817e287f63c041e8dd3e4b08a50be6f6c",
+        "experiment/review_matched_allocation.py": "3089b327b0de1af2bee2c63b51d92710981c706ff514649f775c04f90cea1c40",
+        "experiment/review_update.py": "2854bb46e660d42260a03009ad17b6b911ca250c9dc61b46852af7e286d35198",
+        "experiment/anchored_ensemble.py": "369f14ff8268c43a092590190ce8aeeaf1091f2f6585d22c188f2f4441b380a4",
+        "experiment/run_review_revision.py": "b9d5f3a4be5d5106ecf52154a24c098ba996a20947310a9196a82e614c49314b",
+        "research_v2/protocol_review_round3.md": "9cad52ad938e4913bf0011326f4c41500bcdaf13351109f3b2ebf4f649c7afb6"
+      },
+      "packages": {
+        "numpy": "1.26.4",
+        "pandas": "3.0.3",
+        "scipy": "1.17.1",
+        "scikit-learn": "1.8.0"
+      },
+      "scope": "exploratory fixed-bank matched-count diagnostic on inspected data"
+    },
+    "elliptic_primary": {
+      "options": {
+        "data_file": "data/elliptic_review_v1/elliptic_local_labeled.csv",
+        "dataset_name": "Elliptic_local93_v1",
+        "source_url": "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set",
+        "label_col": "label",
+        "time_col": "time_step",
+        "time_kind": "numeric",
+        "period_origin": "1",
+        "period_seconds": 7.0,
+        "time_unit": "dataset_step",
+        "drop_cols": [
+          "txId"
+        ],
+        "test_periods": [
+          4,
+          5,
+          6
+        ],
+        "delays": [
+          0,
+          1
+        ],
+        "costs": [
+          20.0
+        ],
+        "models": [
+          "lightgbm",
+          "xgboost",
+          "catboost",
+          "tabm"
+        ],
+        "base_seed": 42,
+        "selection_seeds": [
+          42,
+          7,
+          123,
+          2025,
+          2026
+        ],
+        "trials": 20,
+        "tabm_trials": 4,
+        "max_trees": 2000,
+        "max_epochs": 80,
+        "patience": 10,
+        "tree_patience": 100,
+        "jobs": 4,
+        "device": "auto",
+        "prepare_only": false,
+        "output_dir": "results/review_new_stream"
+      },
+      "preparation": {
+        "label_column": "label",
+        "time_column": "time_step",
+        "time_kind": "numeric",
+        "time_unit": "dataset_step",
+        "fixed_origin": "1",
+        "fixed_period_seconds": 7.0,
+        "feature_names": [
+          "local_01",
+          "local_02",
+          "local_03",
+          "local_04",
+          "local_05",
+          "local_06",
+          "local_07",
+          "local_08",
+          "local_09",
+          "local_10",
+          "local_11",
+          "local_12",
+          "local_13",
+          "local_14",
+          "local_15",
+          "local_16",
+          "local_17",
+          "local_18",
+          "local_19",
+          "local_20",
+          "local_21",
+          "local_22",
+          "local_23",
+          "local_24",
+          "local_25",
+          "local_26",
+          "local_27",
+          "local_28",
+          "local_29",
+          "local_30",
+          "local_31",
+          "local_32",
+          "local_33",
+          "local_34",
+          "local_35",
+          "local_36",
+          "local_37",
+          "local_38",
+          "local_39",
+          "local_40",
+          "local_41",
+          "local_42",
+          "local_43",
+          "local_44",
+          "local_45",
+          "local_46",
+          "local_47",
+          "local_48",
+          "local_49",
+          "local_50",
+          "local_51",
+          "local_52",
+          "local_53",
+          "local_54",
+          "local_55",
+          "local_56",
+          "local_57",
+          "local_58",
+          "local_59",
+          "local_60",
+          "local_61",
+          "local_62",
+          "local_63",
+          "local_64",
+          "local_65",
+          "local_66",
+          "local_67",
+          "local_68",
+          "local_69",
+          "local_70",
+          "local_71",
+          "local_72",
+          "local_73",
+          "local_74",
+          "local_75",
+          "local_76",
+          "local_77",
+          "local_78",
+          "local_79",
+          "local_80",
+          "local_81",
+          "local_82",
+          "local_83",
+          "local_84",
+          "local_85",
+          "local_86",
+          "local_87",
+          "local_88",
+          "local_89",
+          "local_90",
+          "local_91",
+          "local_92",
+          "local_93"
+        ],
+        "drop_columns": [
+          "txId"
+        ],
+        "n": 46564,
+        "exact_duplicates_removed": 0,
+        "period_rule": "floor((timestamp-fixed_origin)/fixed_width); no full-file quantiles",
+        "delay_unit": "fixed-width dataset_step period; imposed availability, not observed label arrival"
+      },
+      "input_sha256": "7c9191c5640adeefed61066b7ac062f39604cdf1b8d7a37615f083435ca21ea1",
+      "sources": {
+        "experiment/run_review_stream.py": "1a76e36408bc2c82f8731fc7cf95a0d85512556a016545295e84c1f80049a386",
+        "experiment/review_update.py": "2854bb46e660d42260a03009ad17b6b911ca250c9dc61b46852af7e286d35198",
+        "experiment/anchored_ensemble.py": "369f14ff8268c43a092590190ce8aeeaf1091f2f6585d22c188f2f4441b380a4",
+        "experiment/run_review_revision.py": "b9d5f3a4be5d5106ecf52154a24c098ba996a20947310a9196a82e614c49314b",
+        "experiment/run.py": "8f48bf2a9d7938bfc81c1870c6e504d5038d2e243e90dda305621db6c95888ae",
+        "strong_experiment/bank.py": "04d71333de3b457e3712a25d72d60abd86acf5d7b10b965ca5855a3d916eb321",
+        "strong_experiment/models.py": "a2b677ff5b4c080c383844e15a716325bde8dbf63e1d3ef5ad51382d599652ee",
+        "strong_experiment/run_benchmark.py": "0b22eb48327278b20d3b0e64e48bf1dc806de247735e5af0bb946d90c5873ee3",
+        "strong_experiment/decision.py": "561e052680b1ea25d48b7e77f5ba614e924583731bb206d885c62afd3f546f34"
+      },
+      "metric_stage_has_not_started": true,
+      "independent_confirmation_verified": false,
+      "scope": "verify source independence and original dataset terms; no automatic external confirmation"
+    },
+    "handbook": {
+      "options": {
+        "data_file": "data/entropy_r1_simulated_card.csv",
+        "dataset_name": "Handbook_compact_simulation",
+        "source_url": "https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook/blob/main/Chapter_3_GettingStarted/SimulatedDataset.ipynb",
+        "label_col": "label",
+        "time_col": "day",
+        "time_kind": "numeric",
+        "period_origin": "0",
+        "period_seconds": 7.0,
+        "time_unit": "dataset_step",
+        "drop_cols": [],
+        "test_periods": [
+          4,
+          5,
+          6
+        ],
+        "delays": [
+          0,
+          1
+        ],
+        "costs": [
+          20.0
+        ],
+        "models": [
+          "lightgbm",
+          "xgboost",
+          "catboost"
+        ],
+        "base_seed": 42,
+        "selection_seeds": [
+          42,
+          7,
+          123,
+          2025,
+          2026
+        ],
+        "trials": 3,
+        "tabm_trials": 4,
+        "max_trees": 600,
+        "max_epochs": 80,
+        "patience": 10,
+        "tree_patience": 60,
+        "jobs": 2,
+        "device": "cpu",
+        "prepare_only": false,
+        "output_dir": "results/entropy_r1/handbook_holdout"
+      },
+      "preparation": {
+        "label_column": "label",
+        "time_column": "day",
+        "time_kind": "numeric",
+        "time_unit": "dataset_step",
+        "fixed_origin": "0",
+        "fixed_period_seconds": 7.0,
+        "feature_names": [
+          "log_amount",
+          "sin_hour",
+          "cos_hour"
+        ],
+        "drop_columns": [],
+        "n": 28343,
+        "exact_duplicates_removed": 0,
+        "period_rule": "floor((timestamp-fixed_origin)/fixed_width); no full-file quantiles",
+        "delay_unit": "fixed-width dataset_step period; imposed availability, not observed label arrival"
+      },
+      "input_sha256": "955b3f87515317cff0dcb5a05feb2477e80c5f9cedc731fbe31e327f74cad99a",
+      "sources": {
+        "experiment/run_review_stream.py": "1a76e36408bc2c82f8731fc7cf95a0d85512556a016545295e84c1f80049a386",
+        "experiment/review_update.py": "2854bb46e660d42260a03009ad17b6b911ca250c9dc61b46852af7e286d35198",
+        "experiment/anchored_ensemble.py": "369f14ff8268c43a092590190ce8aeeaf1091f2f6585d22c188f2f4441b380a4",
+        "experiment/run_review_revision.py": "b9d5f3a4be5d5106ecf52154a24c098ba996a20947310a9196a82e614c49314b",
+        "experiment/run.py": "8f48bf2a9d7938bfc81c1870c6e504d5038d2e243e90dda305621db6c95888ae",
+        "strong_experiment/bank.py": "04d71333de3b457e3712a25d72d60abd86acf5d7b10b965ca5855a3d916eb321",
+        "strong_experiment/models.py": "a2b677ff5b4c080c383844e15a716325bde8dbf63e1d3ef5ad51382d599652ee",
+        "strong_experiment/run_benchmark.py": "0b22eb48327278b20d3b0e64e48bf1dc806de247735e5af0bb946d90c5873ee3",
+        "strong_experiment/decision.py": "561e052680b1ea25d48b7e77f5ba614e924583731bb206d885c62afd3f546f34"
+      },
+      "metric_stage_has_not_started": true,
+      "independent_confirmation_verified": false,
+      "scope": "verify source independence and original dataset terms; no automatic external confirmation"
+    },
+    "elliptic_compact_repeats": [
+      {
+        "options": {
+          "data_file": "data/elliptic_review_v1/elliptic_local_labeled.csv",
+          "dataset_name": "Elliptic_local93_v1_tree_repeat",
+          "source_url": "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set",
+          "label_col": "label",
+          "time_col": "time_step",
+          "time_kind": "numeric",
+          "period_origin": "1",
+          "period_seconds": 7.0,
+          "time_unit": "dataset_step",
+          "drop_cols": [
+            "txId"
+          ],
+          "test_periods": [
+            4,
+            5,
+            6
+          ],
+          "delays": [
+            0,
+            1
+          ],
+          "costs": [
+            20.0
+          ],
+          "models": [
+            "lightgbm",
+            "xgboost",
+            "catboost"
+          ],
+          "base_seed": 7,
+          "selection_seeds": [
+            42,
+            7,
+            123,
+            2025,
+            2026
+          ],
+          "trials": 3,
+          "tabm_trials": 4,
+          "max_trees": 600,
+          "max_epochs": 80,
+          "patience": 10,
+          "tree_patience": 60,
+          "jobs": 2,
+          "device": "cpu",
+          "prepare_only": false,
+          "output_dir": "results/entropy_r1/elliptic_tree_repeats"
+        },
+        "preparation": {
+          "label_column": "label",
+          "time_column": "time_step",
+          "time_kind": "numeric",
+          "time_unit": "dataset_step",
+          "fixed_origin": "1",
+          "fixed_period_seconds": 7.0,
+          "feature_names": [
+            "local_01",
+            "local_02",
+            "local_03",
+            "local_04",
+            "local_05",
+            "local_06",
+            "local_07",
+            "local_08",
+            "local_09",
+            "local_10",
+            "local_11",
+            "local_12",
+            "local_13",
+            "local_14",
+            "local_15",
+            "local_16",
+            "local_17",
+            "local_18",
+            "local_19",
+            "local_20",
+            "local_21",
+            "local_22",
+            "local_23",
+            "local_24",
+            "local_25",
+            "local_26",
+            "local_27",
+            "local_28",
+            "local_29",
+            "local_30",
+            "local_31",
+            "local_32",
+            "local_33",
+            "local_34",
+            "local_35",
+            "local_36",
+            "local_37",
+            "local_38",
+            "local_39",
+            "local_40",
+            "local_41",
+            "local_42",
+            "local_43",
+            "local_44",
+            "local_45",
+            "local_46",
+            "local_47",
+            "local_48",
+            "local_49",
+            "local_50",
+            "local_51",
+            "local_52",
+            "local_53",
+            "local_54",
+            "local_55",
+            "local_56",
+            "local_57",
+            "local_58",
+            "local_59",
+            "local_60",
+            "local_61",
+            "local_62",
+            "local_63",
+            "local_64",
+            "local_65",
+            "local_66",
+            "local_67",
+            "local_68",
+            "local_69",
+            "local_70",
+            "local_71",
+            "local_72",
+            "local_73",
+            "local_74",
+            "local_75",
+            "local_76",
+            "local_77",
+            "local_78",
+            "local_79",
+            "local_80",
+            "local_81",
+            "local_82",
+            "local_83",
+            "local_84",
+            "local_85",
+            "local_86",
+            "local_87",
+            "local_88",
+            "local_89",
+            "local_90",
+            "local_91",
+            "local_92",
+            "local_93"
+          ],
+          "drop_columns": [
+            "txId"
+          ],
+          "n": 46564,
+          "exact_duplicates_removed": 0,
+          "period_rule": "floor((timestamp-fixed_origin)/fixed_width); no full-file quantiles",
+          "delay_unit": "fixed-width dataset_step period; imposed availability, not observed label arrival"
+        },
+        "input_sha256": "7c9191c5640adeefed61066b7ac062f39604cdf1b8d7a37615f083435ca21ea1",
+        "sources": {
+          "experiment/run_review_stream.py": "1a76e36408bc2c82f8731fc7cf95a0d85512556a016545295e84c1f80049a386",
+          "experiment/review_update.py": "2854bb46e660d42260a03009ad17b6b911ca250c9dc61b46852af7e286d35198",
+          "experiment/anchored_ensemble.py": "369f14ff8268c43a092590190ce8aeeaf1091f2f6585d22c188f2f4441b380a4",
+          "experiment/run_review_revision.py": "b9d5f3a4be5d5106ecf52154a24c098ba996a20947310a9196a82e614c49314b",
+          "experiment/run.py": "8f48bf2a9d7938bfc81c1870c6e504d5038d2e243e90dda305621db6c95888ae",
+          "strong_experiment/bank.py": "04d71333de3b457e3712a25d72d60abd86acf5d7b10b965ca5855a3d916eb321",
+          "strong_experiment/models.py": "a2b677ff5b4c080c383844e15a716325bde8dbf63e1d3ef5ad51382d599652ee",
+          "strong_experiment/run_benchmark.py": "0b22eb48327278b20d3b0e64e48bf1dc806de247735e5af0bb946d90c5873ee3",
+          "strong_experiment/decision.py": "561e052680b1ea25d48b7e77f5ba614e924583731bb206d885c62afd3f546f34"
+        },
+        "metric_stage_has_not_started": true,
+        "independent_confirmation_verified": false,
+        "scope": "verify source independence and original dataset terms; no automatic external confirmation"
+      },
+      {
+        "options": {
+          "data_file": "data/elliptic_review_v1/elliptic_local_labeled.csv",
+          "dataset_name": "Elliptic_local93_v1_tree_repeat",
+          "source_url": "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set",
+          "label_col": "label",
+          "time_col": "time_step",
+          "time_kind": "numeric",
+          "period_origin": "1",
+          "period_seconds": 7.0,
+          "time_unit": "dataset_step",
+          "drop_cols": [
+            "txId"
+          ],
+          "test_periods": [
+            4,
+            5,
+            6
+          ],
+          "delays": [
+            0,
+            1
+          ],
+          "costs": [
+            20.0
+          ],
+          "models": [
+            "lightgbm",
+            "xgboost",
+            "catboost"
+          ],
+          "base_seed": 42,
+          "selection_seeds": [
+            42,
+            7,
+            123,
+            2025,
+            2026
+          ],
+          "trials": 3,
+          "tabm_trials": 4,
+          "max_trees": 600,
+          "max_epochs": 80,
+          "patience": 10,
+          "tree_patience": 60,
+          "jobs": 2,
+          "device": "cpu",
+          "prepare_only": false,
+          "output_dir": "results/entropy_r1/elliptic_tree_repeats"
+        },
+        "preparation": {
+          "label_column": "label",
+          "time_column": "time_step",
+          "time_kind": "numeric",
+          "time_unit": "dataset_step",
+          "fixed_origin": "1",
+          "fixed_period_seconds": 7.0,
+          "feature_names": [
+            "local_01",
+            "local_02",
+            "local_03",
+            "local_04",
+            "local_05",
+            "local_06",
+            "local_07",
+            "local_08",
+            "local_09",
+            "local_10",
+            "local_11",
+            "local_12",
+            "local_13",
+            "local_14",
+            "local_15",
+            "local_16",
+            "local_17",
+            "local_18",
+            "local_19",
+            "local_20",
+            "local_21",
+            "local_22",
+            "local_23",
+            "local_24",
+            "local_25",
+            "local_26",
+            "local_27",
+            "local_28",
+            "local_29",
+            "local_30",
+            "local_31",
+            "local_32",
+            "local_33",
+            "local_34",
+            "local_35",
+            "local_36",
+            "local_37",
+            "local_38",
+            "local_39",
+            "local_40",
+            "local_41",
+            "local_42",
+            "local_43",
+            "local_44",
+            "local_45",
+            "local_46",
+            "local_47",
+            "local_48",
+            "local_49",
+            "local_50",
+            "local_51",
+            "local_52",
+            "local_53",
+            "local_54",
+            "local_55",
+            "local_56",
+            "local_57",
+            "local_58",
+            "local_59",
+            "local_60",
+            "local_61",
+            "local_62",
+            "local_63",
+            "local_64",
+            "local_65",
+            "local_66",
+            "local_67",
+            "local_68",
+            "local_69",
+            "local_70",
+            "local_71",
+            "local_72",
+            "local_73",
+            "local_74",
+            "local_75",
+            "local_76",
+            "local_77",
+            "local_78",
+            "local_79",
+            "local_80",
+            "local_81",
+            "local_82",
+            "local_83",
+            "local_84",
+            "local_85",
+            "local_86",
+            "local_87",
+            "local_88",
+            "local_89",
+            "local_90",
+            "local_91",
+            "local_92",
+            "local_93"
+          ],
+          "drop_columns": [
+            "txId"
+          ],
+          "n": 46564,
+          "exact_duplicates_removed": 0,
+          "period_rule": "floor((timestamp-fixed_origin)/fixed_width); no full-file quantiles",
+          "delay_unit": "fixed-width dataset_step period; imposed availability, not observed label arrival"
+        },
+        "input_sha256": "7c9191c5640adeefed61066b7ac062f39604cdf1b8d7a37615f083435ca21ea1",
+        "sources": {
+          "experiment/run_review_stream.py": "1a76e36408bc2c82f8731fc7cf95a0d85512556a016545295e84c1f80049a386",
+          "experiment/review_update.py": "2854bb46e660d42260a03009ad17b6b911ca250c9dc61b46852af7e286d35198",
+          "experiment/anchored_ensemble.py": "369f14ff8268c43a092590190ce8aeeaf1091f2f6585d22c188f2f4441b380a4",
+          "experiment/run_review_revision.py": "b9d5f3a4be5d5106ecf52154a24c098ba996a20947310a9196a82e614c49314b",
+          "experiment/run.py": "8f48bf2a9d7938bfc81c1870c6e504d5038d2e243e90dda305621db6c95888ae",
+          "strong_experiment/bank.py": "04d71333de3b457e3712a25d72d60abd86acf5d7b10b965ca5855a3d916eb321",
+          "strong_experiment/models.py": "a2b677ff5b4c080c383844e15a716325bde8dbf63e1d3ef5ad51382d599652ee",
+          "strong_experiment/run_benchmark.py": "0b22eb48327278b20d3b0e64e48bf1dc806de247735e5af0bb946d90c5873ee3",
+          "strong_experiment/decision.py": "561e052680b1ea25d48b7e77f5ba614e924583731bb206d885c62afd3f546f34"
+        },
+        "metric_stage_has_not_started": true,
+        "independent_confirmation_verified": false,
+        "scope": "verify source independence and original dataset terms; no automatic external confirmation"
+      },
+      {
+        "options": {
+          "data_file": "data/elliptic_review_v1/elliptic_local_labeled.csv",
+          "dataset_name": "Elliptic_local93_v1_tree_repeat",
+          "source_url": "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set",
+          "label_col": "label",
+          "time_col": "time_step",
+          "time_kind": "numeric",
+          "period_origin": "1",
+          "period_seconds": 7.0,
+          "time_unit": "dataset_step",
+          "drop_cols": [
+            "txId"
+          ],
+          "test_periods": [
+            4,
+            5,
+            6
+          ],
+          "delays": [
+            0,
+            1
+          ],
+          "costs": [
+            20.0
+          ],
+          "models": [
+            "lightgbm",
+            "xgboost",
+            "catboost"
+          ],
+          "base_seed": 123,
+          "selection_seeds": [
+            42,
+            7,
+            123,
+            2025,
+            2026
+          ],
+          "trials": 3,
+          "tabm_trials": 4,
+          "max_trees": 600,
+          "max_epochs": 80,
+          "patience": 10,
+          "tree_patience": 60,
+          "jobs": 2,
+          "device": "cpu",
+          "prepare_only": false,
+          "output_dir": "results/entropy_r1/elliptic_tree_repeats"
+        },
+        "preparation": {
+          "label_column": "label",
+          "time_column": "time_step",
+          "time_kind": "numeric",
+          "time_unit": "dataset_step",
+          "fixed_origin": "1",
+          "fixed_period_seconds": 7.0,
+          "feature_names": [
+            "local_01",
+            "local_02",
+            "local_03",
+            "local_04",
+            "local_05",
+            "local_06",
+            "local_07",
+            "local_08",
+            "local_09",
+            "local_10",
+            "local_11",
+            "local_12",
+            "local_13",
+            "local_14",
+            "local_15",
+            "local_16",
+            "local_17",
+            "local_18",
+            "local_19",
+            "local_20",
+            "local_21",
+            "local_22",
+            "local_23",
+            "local_24",
+            "local_25",
+            "local_26",
+            "local_27",
+            "local_28",
+            "local_29",
+            "local_30",
+            "local_31",
+            "local_32",
+            "local_33",
+            "local_34",
+            "local_35",
+            "local_36",
+            "local_37",
+            "local_38",
+            "local_39",
+            "local_40",
+            "local_41",
+            "local_42",
+            "local_43",
+            "local_44",
+            "local_45",
+            "local_46",
+            "local_47",
+            "local_48",
+            "local_49",
+            "local_50",
+            "local_51",
+            "local_52",
+            "local_53",
+            "local_54",
+            "local_55",
+            "local_56",
+            "local_57",
+            "local_58",
+            "local_59",
+            "local_60",
+            "local_61",
+            "local_62",
+            "local_63",
+            "local_64",
+            "local_65",
+            "local_66",
+            "local_67",
+            "local_68",
+            "local_69",
+            "local_70",
+            "local_71",
+            "local_72",
+            "local_73",
+            "local_74",
+            "local_75",
+            "local_76",
+            "local_77",
+            "local_78",
+            "local_79",
+            "local_80",
+            "local_81",
+            "local_82",
+            "local_83",
+            "local_84",
+            "local_85",
+            "local_86",
+            "local_87",
+            "local_88",
+            "local_89",
+            "local_90",
+            "local_91",
+            "local_92",
+            "local_93"
+          ],
+          "drop_columns": [
+            "txId"
+          ],
+          "n": 46564,
+          "exact_duplicates_removed": 0,
+          "period_rule": "floor((timestamp-fixed_origin)/fixed_width); no full-file quantiles",
+          "delay_unit": "fixed-width dataset_step period; imposed availability, not observed label arrival"
+        },
+        "input_sha256": "7c9191c5640adeefed61066b7ac062f39604cdf1b8d7a37615f083435ca21ea1",
+        "sources": {
+          "experiment/run_review_stream.py": "1a76e36408bc2c82f8731fc7cf95a0d85512556a016545295e84c1f80049a386",
+          "experiment/review_update.py": "2854bb46e660d42260a03009ad17b6b911ca250c9dc61b46852af7e286d35198",
+          "experiment/anchored_ensemble.py": "369f14ff8268c43a092590190ce8aeeaf1091f2f6585d22c188f2f4441b380a4",
+          "experiment/run_review_revision.py": "b9d5f3a4be5d5106ecf52154a24c098ba996a20947310a9196a82e614c49314b",
+          "experiment/run.py": "8f48bf2a9d7938bfc81c1870c6e504d5038d2e243e90dda305621db6c95888ae",
+          "strong_experiment/bank.py": "04d71333de3b457e3712a25d72d60abd86acf5d7b10b965ca5855a3d916eb321",
+          "strong_experiment/models.py": "a2b677ff5b4c080c383844e15a716325bde8dbf63e1d3ef5ad51382d599652ee",
+          "strong_experiment/run_benchmark.py": "0b22eb48327278b20d3b0e64e48bf1dc806de247735e5af0bb946d90c5873ee3",
+          "strong_experiment/decision.py": "561e052680b1ea25d48b7e77f5ba614e924583731bb206d885c62afd3f546f34"
+        },
+        "metric_stage_has_not_started": true,
+        "independent_confirmation_verified": false,
+        "scope": "verify source independence and original dataset terms; no automatic external confirmation"
+      }
+    ]
+  }
+}
